@@ -59,16 +59,11 @@ def summary(g_limit):
                print("INVALID!!!")           
    
   
-                
-     
-   
-
-
 def till():
-   ask_limit
+  
    limit=ask_limit()
    summary(limit)
 
-till()
+
 
  
